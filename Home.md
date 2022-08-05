@@ -6,7 +6,7 @@ AllHills is a clone of AllTrails, a web application for hiking lovers to explore
 
 Live Link: [AllHills](https://www.alltrails.com/)
 
-+ [MVP List](mvp-list)
++ [MVP List](mvp_list)
 + [Database Schema](database-schema)
 + [Sample State](sample-state)
 + [Fronted Routes and Components](fronted-routes-and-component)
