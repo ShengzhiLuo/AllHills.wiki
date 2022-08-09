@@ -16,7 +16,7 @@
   trails: {
     24: {
       id: 24,
-      name: "Lands End Trail"
+      name: "Lands End Trail",
       longitude: -122,       
       latitude: 38,       
       length: 7.5,       
@@ -68,7 +68,7 @@
       country: "United States",       
       state: "California"
     }
-  }
+  },
   reviews: {
       10: {
          id: 10, 
@@ -96,7 +96,7 @@
       user_id: 22,
       content: 'sample_photo.png'
     }
-  }
+  },
  tags: {
    4:{
      id: 8,
