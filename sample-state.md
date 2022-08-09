@@ -31,7 +31,7 @@
     },
     25: {
       id: 25,
-      name: "Sunset Trail"
+      name: "Sunset Trail",
       longitude: -120,       
       latitude: 36,       
       length: 9.1,       
@@ -74,7 +74,7 @@
          id: 10, 
          user_id: 11,
          trail_id: 4,
-         photo_id: 2
+         photo_id: 2,
          rating: 4.2,
          comment: "I love this trail. Wonderful views.",
          trail_date: 2021-12-12
@@ -83,7 +83,7 @@
         id: 11, 
         user_id: 1,
         trail_id: 2,
-        photo_id: 4
+        photo_id: 4,
         rating: 5.0,
         comment: "I love hiking on this trail. It is a lovely time with my dog.",
         trail_date: 2020-08-23
