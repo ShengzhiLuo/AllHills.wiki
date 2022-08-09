@@ -5,21 +5,18 @@
     1: {
       id: 1,
       email: "billykimba@gmail.com",
-      first_name: "Billy",
-      last_name: "Kimba",
-      bio: "I love hiking with my dog"
+      username: "Billy Kimba",
     },
     2: {
       id: 2,
       email: "thomasshelby@gmail.com",
-      first_name: "Thomas",
-      last_name: "Shelby",
-      bio: "For any of you that have any ambition, tomorrow we begin our hike in London"
+      username: "Thomas Shelby",
     }
   },
   trails: {
     24: {
       id: 24,
+      name: "Lands End Trail"
       longitude: -122,       
       latitude: 38,       
       length: 7.5,       
@@ -34,6 +31,7 @@
     },
     25: {
       id: 25,
+      name: "Sunset Trail"
       longitude: -120,       
       latitude: 36,       
       length: 9.1,       
@@ -51,9 +49,9 @@
     1: {
       id: 1,
       name: "Zion National Park",
+      acreage: 146,597,
       longitude: -113.79,       
-      latitude: 37.29,       
-      acreage: 146,597,       
+      latitude: 37.29,              
       contact: "435-772-3256",     
       description: "Want to find the best trails in Zion National Park for an adventurous hike or a family trip? AllTrails has 112 great hiking trails, biking trails, running trails and more. Enjoy hand-curated trail maps, along with reviews and photos from nature lovers like you.",       
       country: "United States",       
@@ -62,9 +60,9 @@
     2: {
       id: 2,
       name: "Yosemite Natonal Park",
+      acreage: 146,597,   
       longitude: -126,       
-      latitude: 33.34,      
-      acreage: 146,597,       
+      latitude: 33.34,             
       contact: "877-989-2787",     
       description: "With over 3.5 million yearly visitors from throughout the world, the iconic Yosemite National Park is known for some of the most beautiful hikes and landscapes in the United States. There are over 800 miles of trails to explore through Yosemite Valley, Tuolumne Meadows, and Wawona.",       
       country: "United States",       
@@ -74,21 +72,21 @@
   reviews: {
       10: {
          id: 10, 
-         userId: 11,
+         user_id: 11,
          trail_id: 4,
+         photo_id: 2
          rating: 4.2,
-         tag: "Hiking",
-         description: "I love this trail. Wonderful views.",
-         date_hiked: 2021-12-12
+         comment: "I love this trail. Wonderful views.",
+         trail_date: 2021-12-12
       },
       11: {
         id: 11, 
-        userId: 1,
+        user_id: 1,
         trail_id: 2,
+        photo_id: 4
         rating: 5.0,
-        tag: "Dog-friendly",
-        description: "I love hiking on this trail. It is a lovely time with my dog.",
-        date_hiked: 2020-08-23
+        comment: "I love hiking on this trail. It is a lovely time with my dog.",
+        trail_date: 2020-08-23
     }
   },
   photos: {
@@ -96,9 +94,17 @@
       id: 3,
       trail_id: 7,
       user_id: 22,
-      address: 'sample_photo.png'
+      content: 'sample_photo.png'
     }
   }
+ tags: {
+   4:{
+     id: 8,
+     description: "hiking",
+     trail_id: 4,
+     park_id: 8
+     }
+    }
   },
   ui: {
    modal: true/false
