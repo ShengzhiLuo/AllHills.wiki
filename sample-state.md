@@ -1,141 +1,110 @@
 {
-  entities: {
-    trails: {
-      1: {
-        id: 1,
-        name: "Wildcat Peak Trail",
-        overview:"Wildcat Peak Trail via Laurel Canyon and Sylvan Trail is a 3.2 mile heavily trafficked loop trail located near Berkeley, California that features beautiful wild flowers and is rated as moderate. The trail is primarily used for hiking, running, and nature trips and is accessible year-round.",
-        description:"This scenic loop takes you from the Tilden Park Environmental Education Center to the summit of Wildcat Peak via the Jewel Lake, Sylvan, Peak and Laurel Canyon trails. Terrific views of the Bay Area and a variety of plants and birds keep this route interesting throughout. This route may be very muddy in wet weather.",
-        difficulty: "Moderate",
-        length: 3.2,
-        elevation: 672,
-        routeType: "Loop",
-        lat: 37.90486,
-        lng: -122.24505,
-        parkId: 21
-      },
-      2: {
-        id: 2,
-        name: "Inspiration Point Trail",
-        overview:"Inspiration Point to Wildcat Peak is a 4 mile heavily trafficked out and back trail located near Kensington, California that offers the chance to see wildlife and is rated as moderate. The trail is primarily used for hiking, walking, running, and bird watching and is best used from March until October.",
-        description:"4.6 mi round trip on paved trail. Beautiful views of whole Bay Area. Good for biking or hiking. Went off pavement at Peace Park sign, about 1/4 mile to stone circle with fabulous views of Bay and Mt Diablo. Room to sit and enjoy early lunch or snack. This was out and back. One can continue on the Nimitz for a longer walk for many miles. Lot can fill up but there is additional parking along the road for a few cars. Suitable any time of the year.",
-        difficulty: "Moderate",
-        length: 4.0,
-        elevation: 452,
-        routeType: "Out & back",
-        lat: 37.90486,
-        lng: -122.24505,
-        parkId: 21
-      },
-      3: {
-        id: 3,
-        name: "Glacier Point to Half Dome",
-        overview:"Glacier Point to Half Dome is a 20.3 mile heavily trafficked out and back trail located near Yosemite Valley, California that features a waterfall and is only recommended for very experienced adventurers. The trail is primarily used for hiking and is best used from June until September.",
-        description:"Enjoy gorgeous views of Half Dome from Glacier Point before you begin your hike. Soak in the views as you descend from Glacier Point toward Illilouette Falls. Wear sunscreen, as this section of trail is quite exposed. A couple of miles of elevation loss take you over the top of the falls, a great place to filter water or cool off. Continuing onward, the next few miles contain some elevation gains and losses, with plenty of tree cover for shade and breaks. Enjoy continual peeks at Half Dome and the valley floor along this stretch of trail. Approximately 6 miles in, you will approach Nevada Falls, a popular destination which many hike to via 4 mile trail. There is plenty of space at the top of the falls for a lunch or snack break, as well as photo ops before you continue your journey to Half Dome. Pit toilets are also located just past the falls as you continue toward Half Dome. The trail is easy to moderate at this point, as you approach Little Yosemite Valley Backpackers Camp and branch off toward Half Dome. Signs are well marked and easy to follow in this area. Another couple of miles bring you to the approach of Half Dome, where you will begin your +2 mile ascent with permit in hand.",
-        difficulty: "Hard",
-        length: 3.2,
-        elevation: 672,
-        routeType: "Out & back",
-        lat: 37.72736,
-        lng: -119.57502,
-        parkID: 37
-      }
+entities: {
+  users: {
+    1: {
+      id: 1,
+      email: "billykimba@gmail.com",
+      first_name: "Billy",
+      last_name: "Kimba",
+      bio: "I love hiking with my dog"
     },
-    parks: {
-      21: {
-        id: 21,
-        name: "Tilden Regional Park",
-        acreage: 2079,
-        hours: "Monday 5:00 am - 10:00 pm | Tuesday 5:00 am - 10:00 pm | Wednesday 5:00 am - 10:00 pm | Thursday 5:00 am - 10:00 pm |Friday 5:00 am - 10:00 pm | Saturday 5:00 am - 10:00 pm | Sunday 5:00 am - 10:00 pm",
-        description: "Tilden Regional Park, also known as Tilden Park, is a 2,079-acre regional park in the East Bay, part of the San Francisco Bay Area in California. It is between the Berkeley Hills and San Pablo Ridge.",
-        webLink: 'http://www.ebparks.org/parks/tilden.htm',
-        lat: 37.90486,
-        lng: -122.24505,
-        state: "California"
-      },
-      37: {
-        id: 37,
-        name: "Yosemite National Park",
-        acreage: 759620,
-        hours: 'Monday: All day | Tuesday: All day | Wednesday: All day | Thursday: All day | Friday: All day | Saturday All day | Sunday All day',
-        description: "With over 3.5 million yearly visitors from throughout the world, the iconic Yosemite National Park is known for some of the most beautiful hikes and landscapes in the United States. There are over 800 miles of trails to explore through Yosemite Valley, Tuolumne Meadows, and Wawona. Yosemite has so much to see including the sequoias, the flower filed meadows and valleys left behind from the glaciers, the highest waterfall in the United States, and the spectacular Half Dome and El Capitan.",
-        contact: 2093720200,
-        fbLink: 'https://www.facebook.com/YosemiteNPS',
-        twitterLink: 'https://twitter.com/YosemiteNPS',
-        webLink: 'https://www.nps.gov/yose/index.htm',
-        lat: 37.72736,
-        lng: -119.57502,
-        state: "California"
-      }
-    },
-    reviews: {
-      345: {
-        id: 345,
-        body: "Lovely green grass after the rains, 360 degree views.",
-        rating: 5,
-        activityDate: 2021-11-06,
-        authorId: 17989,
-        trailId: 1
-      },
-       9876: {
-        id: 9876,
-        body: "bit rocky and strangely muddy but great view",
-        rating: 4,
-        activityDate: 2021-08-22,
-        authorId: 569,
-        trailId: 2
-      }
-    },
-    tags: {
-      1: {
-        id: 1,
-        body: "Muddy"
-      },
-      2: {
-        id: 2,
-        body: "Hiking"
-      }, 
-      3: {
-        id: 3,
-        body: "Running"
-      },
-      4: {
-        id: 4,
-        body: "Wildlife"
-      }  
-    },
-    trailTags: {
-      1: {
-        id: 1,
-        tagId: 3,
-        trailId: 1
-      },
-      2: {
-        id: 2,
-        tagId: 4,
-        trailId: 1
-      }
-    },
-    parkTags: {
-      1: {
-        id: 1,
-        tagId: 3,
-        parkId: 21
-      },
-      2: {
-        id: 2,
-        tagId: 4,
-        parkId: 37
-      }
+    2: {
+      id: 2,
+      email: "thomasshelby@gmail.com",
+      first_name: "Thomas",
+      last_name: "Shelby",
+      bio: "For any of you that have any ambition, tomorrow we begin our hike in London"
     }
   },
-  ui: {
-    loading: true/false,
-    mapModal: true/false
+  trails: {
+    24: {
+      id: 24,
+      longitude: -122,       
+      latitude: 38,       
+      length: 7.5,       
+      difficulty_level: "moderate",       
+      elevation_gain: 1,689,       
+      route_type: "Point to point",       
+      estimated_time: "Est. 3h 40m",       
+      description: "Get to know this 7.5-mile loop trail near Mill Valley, California. Generally considered a moderately challenging route, it takes an average of 3 h 40 min to complete. This is a very popular area for hiking and trail running, so you'll likely encounter other people while exploring. The trail is open year-round and is beautiful to visit anytime.",       
+      state: "California",       
+      city: "Mill Valley",
+      park_id: 3
+    },
+    25: {
+      id: 25,
+      longitude: -120,       
+      latitude: 36,       
+      length: 9.1,       
+      difficulty_level: "moderate",       
+      elevation_gain: 1,833,       
+      route_type: "Loop",       
+      estimated_time: "Est. 4h 18m",       
+      description: "Check out this 9.1-mile loop trail near Muir Beach, California. Generally considered a moderately challenging route, it takes an average of 4 h 18 min to complete. This is a popular trail for birding, hiking, and trail running, but you can still enjoy some solitude during quieter times of day. The best times to visit this trail are April through September. Dogs are welcome, but must be on a leash.",       
+      state: "California",       
+      city: "Marin Headlands",
+      park_id: 3
+    }
   },
-  errors: {
-    login: ["Incorrect username/password combination"],
-    reviewForm: ["Review body cannot be blank"],
+  parks: {
+    1: {
+      id: 1,
+      name: "Zion National Park",
+      longitude: -113.79,       
+      latitude: 37.29,       
+      acreage: 146,597,       
+      contact: "435-772-3256",     
+      description: "Want to find the best trails in Zion National Park for an adventurous hike or a family trip? AllTrails has 112 great hiking trails, biking trails, running trails and more. Enjoy hand-curated trail maps, along with reviews and photos from nature lovers like you.",       
+      country: "United States",       
+      state: "Utah"
+    },
+    2: {
+      id: 2,
+      name: "Yosemite Natonal Park",
+      longitude: -126,       
+      latitude: 33.34,      
+      acreage: 146,597,       
+      contact: "877-989-2787",     
+      description: "With over 3.5 million yearly visitors from throughout the world, the iconic Yosemite National Park is known for some of the most beautiful hikes and landscapes in the United States. There are over 800 miles of trails to explore through Yosemite Valley, Tuolumne Meadows, and Wawona.",       
+      country: "United States",       
+      state: "California"
+    }
+  }
+  reviews: {
+      10: {
+         id: 10, 
+         userId: 11,
+         trail_id: 4,
+         rating: 4.2,
+         tag: "Hiking",
+         description: "I love this trail. Wonderful views.",
+         date_hiked: 2021-12-12
+      },
+      11: {
+        id: 11, 
+        userId: 1,
+        trail_id: 2,
+        rating: 5.0,
+        tag: "Dog-friendly",
+        description: "I love hiking on this trail. It is a lovely time with my dog.",
+        date_hiked: 2020-08-23
+    }
   },
-  session: { currentUserId: 387 }
+  photos: {
+    3: {
+      id: 3,
+      trail_id: 7,
+      user_id: 22,
+      address: 'sample_photo.png'
+    }
+  }
+},
+ui: {
+  modal: true/false
+},
+errors: {
+  session: ["Incorrect username or password."],
+  user: ["Password length minimum 6 characters"]
+},
+session: { currUserId: 11 }
 }
