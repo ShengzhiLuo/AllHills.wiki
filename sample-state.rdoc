@@ -1,5 +1,5 @@
-{
-entities: {
+  { 
+  entities: {
   users: {
     1: {
       id: 1,
@@ -98,13 +98,13 @@ entities: {
       address: 'sample_photo.png'
     }
   }
-},
-ui: {
-  modal: true/false
-},
-errors: {
+  },
+  ui: {
+   modal: true/false
+ },
+  errors: {
   session: ["Incorrect username or password."],
   user: ["Password length minimum 6 characters"]
-},
-session: { currUserId: 11 }
-}
+  },
+  session: { currUserId: 11 }
+  }
