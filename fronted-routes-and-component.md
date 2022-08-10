@@ -1,2 +1,24 @@
 * ``/``
   * ``Splash``
+* ``/login``
+  * ``SessionForm``
+* ``/signup``
+  * ``SessionForm``
+* ``/parks/:id``
+  * ``ParkDetailView``
+  * ``ParkTrailIndex``
+    * ``ParkTrailIndexItem``
+* ``/explore``
+  * ``ExploreTrailIndex``
+* ``/trails/:id``
+  * ``TrailDetailView``
+  * ``ReviewIndex``
+    * ``ReviewIndexItem``
+* ``/users/:id``
+  * ``UserIndex``
+  * ``ReviewIndex``
+    * ``ReviewIndexItem``
+* ``/trails/:id/reviews/new``
+  * ``ReviewForm``
+* ``/users/:id/reviews/edit``
+  * ``ReviewForm``
