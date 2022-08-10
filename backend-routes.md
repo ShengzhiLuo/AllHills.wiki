@@ -26,3 +26,5 @@
 
 ### ``reviews``
 * ``POST /api/trails/:id/reviews`` - create a review
+### ``photos``
+* ``GET /api/trails/:id/photos`` - show the photos of a trail
