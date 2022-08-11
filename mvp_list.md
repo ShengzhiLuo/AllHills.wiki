@@ -1,5 +1,7 @@
 # MVP List
 
+AllHills is a clone of AllTrails, a web application for hiking lovers to explore outdoor activities of trails and parks across the country.
+
 ## 1. Hosting on Heroku
 
 ## 2. New account creation, login and guest/demo login
