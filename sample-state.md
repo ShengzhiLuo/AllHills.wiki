@@ -20,14 +20,14 @@
       longitude: -122,       
       latitude: 38,       
       length: 7.5,       
-      difficulty_level: "moderate",       
-      elevation_gain: 1,689,       
-      route_type: "Point to point",       
-      estimated_time: "Est. 3h 40m",       
+      difficultyLevel: "moderate",       
+      elevationGain: 1,689,       
+      routeType: "Point to point",       
+      estimatedTime: "Est. 3h 40m",       
       description: "Get to know this 7.5-mile loop trail near Mill Valley, California. Generally considered a moderately challenging route, it takes an average of 3 h 40 min to complete. This is a very popular area for hiking and trail running, so you'll likely encounter other people while exploring. The trail is open year-round and is beautiful to visit anytime.",       
       state: "California",       
       city: "Mill Valley",
-      park_id: 3
+      parkId: 3
     },
     25: {
       id: 25,
@@ -35,14 +35,14 @@
       longitude: -120,       
       latitude: 36,       
       length: 9.1,       
-      difficulty_level: "moderate",       
-      elevation_gain: 1,833,       
-      route_type: "Loop",       
-      estimated_time: "Est. 4h 18m",       
+      difficultyLevel: "moderate",       
+      elevationGain: 1,833,       
+      routeType: "Loop",       
+      estimatedTime: "Est. 4h 18m",       
       description: "Check out this 9.1-mile loop trail near Muir Beach, California. Generally considered a moderately challenging route, it takes an average of 4 h 18 min to complete. This is a popular trail for birding, hiking, and trail running, but you can still enjoy some solitude during quieter times of day. The best times to visit this trail are April through September. Dogs are welcome, but must be on a leash.",       
       state: "California",       
       city: "Marin Headlands",
-      park_id: 3
+      parkId: 3
     }
   },
   parks: {
@@ -72,28 +72,28 @@
   reviews: {
       10: {
          id: 10, 
-         user_id: 11,
-         trail_id: 4,
-         photo_id: 2,
+         userId: 11,
+         trailId: 4,
+         photoId: 2,
          rating: 4.2,
          comment: "I love this trail. Wonderful views.",
-         trail_date: 2021-12-12
+         trailDate: 2021-12-12
       },
       11: {
         id: 11, 
-        user_id: 1,
-        trail_id: 2,
-        photo_id: 4,
+        userId: 1,
+        trailId: 2,
+        photoId: 4,
         rating: 5.0,
         comment: "I love hiking on this trail. It is a lovely time with my dog.",
-        trail_date: 2020-08-23
+        trailDate: 2020-08-23
     }
   },
   photos: {
     3: {
       id: 3,
-      trail_id: 7,
-      user_id: 22,
+      trailId: 7,
+      userId: 22,
       content: 'sample_photo.png'
     }
   },
@@ -101,8 +101,8 @@
    4:{
      id: 8,
      description: "hiking",
-     trail_id: 4,
-     park_id: 8
+     trailId: 4,
+     parkId: 8
      }
     }
   },
