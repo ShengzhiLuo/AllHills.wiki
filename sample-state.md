@@ -119,8 +119,7 @@
    modal: true/false
  },
   errors: {
-  session: ["Incorrect username or password."],
-  user: ["Password length minimum 6 characters"]
+  session: ["Incorrect username or password."]
   },
   session: { currUserId: 11 }
   }
